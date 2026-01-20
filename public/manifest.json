@@ -1,0 +1,16 @@
+{
+  "short_name": "NEXUS",
+  "name": "NEXUS Life RPG",
+  "icons": [
+    {
+      "src": "nexus-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#09090b",
+  "background_color": "#09090b"
+}
